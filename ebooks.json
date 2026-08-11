@@ -1,0 +1,18 @@
+{
+  "categories": [
+    {
+      "id": "1",
+      "name": "Teknologi",
+      "books": [
+        {
+          "id": "101",
+          "title": "Belajar Android Java",
+          "author": "John Doe",
+          "description": "Panduan lengkap membuat aplikasi Android menggunakan Java.",
+          "cover_url": "https://via.placeholder.com/150",
+          "pdf_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+        }
+      ]
+    }
+  ]
+}
